@@ -1,0 +1,37 @@
+{
+    "activation_functions": [
+        "",
+        "tanh",
+        "tanh",
+        "tanh",
+        ""
+    ],
+    "analysis_path": "",
+    "auto_cost_scale": 1,
+    "batch_size": 256,
+    "center_cost_scale": 0.0001,
+    "checkpoint_step": 5000,
+    "dist_sig_parameters": [
+        6.5,
+        12,
+        4,
+        1,
+        2,
+        4
+    ],
+    "distance_cost_scale": 500,
+    "gpu_memory_fraction": 0,
+    "id": "",
+    "l2_reg_constant": 0.001,
+    "learning_rate": 0.001,
+    "main_path": "emap_runs/train01/run0",
+    "n_neurons": [
+        150,
+        150,
+        150,
+        2
+    ],
+    "n_steps": 10000,
+    "periodicity": Infinity,
+    "summary_step": 100
+}

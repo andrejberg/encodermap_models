@@ -1,0 +1,3 @@
+model_checkpoint_path: "step9999.ckpt"
+all_model_checkpoint_paths: "step5000.ckpt"
+all_model_checkpoint_paths: "step9999.ckpt"

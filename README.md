@@ -1,0 +1,1 @@
+These EncoderMap models were trained during my time as a PhD student at the University of Konstanz.
